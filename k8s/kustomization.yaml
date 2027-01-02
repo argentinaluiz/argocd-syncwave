@@ -9,4 +9,4 @@ resources:
 images:
 - name: myapp
   newName: ghcr.io/argentinaluiz/argocd-syncwave
-  newTag: v0.0.1022
+  newTag: v0.0.1023
